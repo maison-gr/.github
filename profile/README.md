@@ -7,7 +7,9 @@
 
 <br>
 
-Maison GR is a digital product studio in Québec City. We design, build and run our own SaaS, and we build yours with the same care.
+Maison GR is a product studio in Québec City. We design and build websites, apps and SaaS for clients anywhere in the world: multilingual, private by design, at a fixed price agreed in writing before work starts.
+
+**Built in Québec. Shipped anywhere.** · [Our work](https://www.maisongr.com/en/work) · [Fixed-price jobs](https://www.maisongr.com/en/fixed-price) · [Free website check](https://checker.maisongr.com) · [hello@maisongr.com](mailto:hello@maisongr.com)
 
 <br>
 
@@ -34,6 +36,18 @@ Maison GR is a digital product studio in Québec City. We design, build and run 
 <a href="https://www.checker.maisongr.com"><img src="https://raw.githubusercontent.com/maison-gr/.github/main/profile/assets/website-passport.svg" width="100%" alt="Website Passport — free website checker in ten languages: the site set in type, each score in a weight that matches it. Operating at checker.maisongr.com."></a>
 
 **[Website Passport](https://www.checker.maisongr.com)** — A free website checker in ten languages, with no account: enter an address and the site is set in type, each score in a weight that matches it. Eight scores, a full report and thirteen free tools.
+
+<br>
+
+### In private beta
+
+By invitation: write to [hello@maisongr.com](mailto:hello@maisongr.com).
+
+| Product | What it does |
+|---|---|
+| [**Growth Brain**](https://www.maisongr.com/en/work/growth-brain) | Turns a company’s website into its social posts. Nothing goes out until a person approves it. |
+| [**Ensemble**](https://www.maisongr.com/en/work/ensemble) | From quote to invoice for studios of 5 to 50 people, with nothing typed twice. |
+| [**Dossier**](https://www.maisongr.com/en/work/dossier) | Answers from a company’s own documents, each one with its source. |
 
 <br>
 
