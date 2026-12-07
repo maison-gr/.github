@@ -25,9 +25,9 @@ Maison GR is a digital product studio in Québec City. We design, build and run 
 
 <br>
 
-<a href="https://www.signumcareer.com"><img src="https://raw.githubusercontent.com/maison-gr/.github/main/profile/assets/signum.svg" width="100%" alt="Signum — bilingual recruitment platform for Canada. Operating at signumcareer.com."></a>
+<a href="https://www.signumcareer.com"><img src="https://raw.githubusercontent.com/maison-gr/.github/main/profile/assets/signum.png" width="100%" alt="Signum: learn a new field, prove it, get hired. Free courses, verifiable certificates and jobs in Canada. Operating at signumcareer.com."></a>
 
-**[Signum](https://www.signumcareer.com)** — Hiring, explained. A bilingual platform connecting Canadian candidates and employers through explainable matching and a built-in ATS.
+**[Signum](https://www.signumcareer.com)** — Learn a new field, prove it, get hired. Free courses in 16 fields, certificates anyone can verify, and jobs across Canada, in English and French, with a hiring workspace for employers.
 
 <br>
 
