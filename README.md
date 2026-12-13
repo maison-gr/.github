@@ -21,8 +21,6 @@ By invitation: write to [hello@maisongr.com](mailto:hello@maisongr.com).
 
 | Product | What it does |
 |---|---|
-| [**Growth Brain**](https://www.maisongr.com/en/work/growth-brain) | Turns a company’s website into its social posts. Nothing goes out until a person approves it. |
-| [**Ensemble**](https://www.maisongr.com/en/work/ensemble) | From quote to invoice for studios of 5 to 50 people, with nothing typed twice. |
 | [**Dossier**](https://www.maisongr.com/en/work/dossier) | Answers from a company’s own documents, each one with its source. |
 
 ## Open source
@@ -47,8 +45,8 @@ By invitation: write to [hello@maisongr.com](mailto:hello@maisongr.com).
 
 ## Licence
 
-The text, logo and artwork in this repository are not open source. All rights are reserved by Maison GR Inc.; see [LICENSE](LICENSE). To ask for permission to use them, write to [hello@maisongr.com](mailto:hello@maisongr.com).
+The text, logo and artwork in this repository are not open source. All rights are reserved by Maison GR; see [LICENSE](LICENSE). To ask for permission to use them, write to [hello@maisongr.com](mailto:hello@maisongr.com).
 
 ---
 
-<sub>Maison GR Inc. · [maisongr.com](https://www.maisongr.com) · [hello@maisongr.com](mailto:hello@maisongr.com) · Québec City, Canada</sub>
+<sub>Maison GR · [maisongr.com](https://www.maisongr.com) · [hello@maisongr.com](mailto:hello@maisongr.com) · Québec City, Canada</sub>
