@@ -45,8 +45,6 @@ By invitation: write to [hello@maisongr.com](mailto:hello@maisongr.com).
 
 | Product | What it does |
 |---|---|
-| [**Growth Brain**](https://www.maisongr.com/en/work/growth-brain) | Turns a company’s website into its social posts. Nothing goes out until a person approves it. |
-| [**Ensemble**](https://www.maisongr.com/en/work/ensemble) | From quote to invoice for studios of 5 to 50 people, with nothing typed twice. |
 | [**Dossier**](https://www.maisongr.com/en/work/dossier) | Answers from a company’s own documents, each one with its source. |
 
 <br>
@@ -69,4 +67,4 @@ The tools we build with, held to the same standard as our clients' products: tes
 
 ---
 
-<sub>Maison GR Inc. · [maisongr.com](https://www.maisongr.com) · [hello@maisongr.com](mailto:hello@maisongr.com) · Québec City, Canada</sub>
+<sub>Maison GR · [maisongr.com](https://www.maisongr.com) · [hello@maisongr.com](mailto:hello@maisongr.com) · Québec City, Canada</sub>
